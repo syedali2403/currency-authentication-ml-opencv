@@ -1,0 +1,1 @@
+.venv/\n__pycache__/\n*.py[cod]\nmodels/*.joblib\noutputs/\n.DS_Store\n
